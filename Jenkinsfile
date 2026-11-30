@@ -8,7 +8,7 @@ pipeline {
 
     environment {
         REPO_URL = 'https://github.com/sebastianrigar90/devops-web.git'  // cambiar
-        IMAGE    = 'docker.io/sebastianrigar90/devops-web'               // cambiar
+        IMAGE    = 'docker.io/sebastianrg90/devops-web'              // cambiar
         TAG      = "${env.BUILD_NUMBER}"
     }
 
